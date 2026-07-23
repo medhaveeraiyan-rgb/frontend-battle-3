@@ -1,7 +1,5 @@
 # NeuralFlow — AI-Powered Data Automation Platform
 
-IIT Bhubaneswar FrontEnd Battle 3.0 submission.
-
 ## Stack
 - React 18 (Vite)
 - Tailwind CSS 3
